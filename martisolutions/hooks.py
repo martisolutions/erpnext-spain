@@ -83,7 +83,9 @@ app_include_js = "/assets/martisolutions/js/ai_chat_widget.js"
 # ------------
 
 # before_install = "martisolutions.install.before_install"
-# after_install = "martisolutions.install.after_install"
+after_install = "martisolutions.martisolutions.utils.after_install"
+before_migrate = "martisolutions.martisolutions.utils.before_migrate"
+after_migrate = "martisolutions.martisolutions.utils.after_migrate"
 
 # Uninstallation
 # ------------

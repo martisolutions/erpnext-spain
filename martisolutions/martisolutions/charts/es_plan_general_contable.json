@@ -1,0 +1,848 @@
+{
+    "country_code": "es",
+    "name": "Spain Plan General Contable (PGC)",
+    "tree": {
+        "ACTIVO - PGC": {
+            "INMOVILIZADO INTANGIBLE": {
+                "Investigación y desarrollo": {
+                    "account_number": "200",
+                    "account_type": "Fixed Asset"
+                },
+                "Concesiones administrativas": {
+                    "account_number": "201",
+                    "account_type": "Fixed Asset"
+                },
+                "Propiedad industrial": {
+                    "account_number": "202",
+                    "account_type": "Fixed Asset"
+                },
+                "Fondo de comercio": {
+                    "account_number": "203",
+                    "account_type": "Fixed Asset"
+                },
+                "Aplicaciones informáticas": {
+                    "account_number": "206",
+                    "account_type": "Fixed Asset"
+                },
+                "Anticipos para inmovilizaciones intangibles": {
+                    "account_number": "209",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "20",
+                "account_type": "Fixed Asset"
+            },
+            "INMOVILIZADO MATERIAL": {
+                "Terrenos y bienes naturales": {
+                    "account_number": "210",
+                    "account_type": "Fixed Asset"
+                },
+                "Construcciones": {
+                    "account_number": "211",
+                    "account_type": "Fixed Asset"
+                },
+                "Instalaciones técnicas": {
+                    "account_number": "212",
+                    "account_type": "Fixed Asset"
+                },
+                "Maquinaria": {
+                    "account_number": "213",
+                    "account_type": "Fixed Asset"
+                },
+                "Utillaje": {
+                    "account_number": "214",
+                    "account_type": "Fixed Asset"
+                },
+                "Otras instalaciones": {
+                    "account_number": "215",
+                    "account_type": "Fixed Asset"
+                },
+                "Mobiliario": {
+                    "account_number": "216",
+                    "account_type": "Fixed Asset"
+                },
+                "Equipos para procesos de información": {
+                    "account_number": "217",
+                    "account_type": "Fixed Asset"
+                },
+                "Elementos de transporte": {
+                    "account_number": "218",
+                    "account_type": "Fixed Asset"
+                },
+                "Otro inmovilizado material": {
+                    "account_number": "219",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "21",
+                "account_type": "Fixed Asset"
+            },
+            "INVERSIONES INMOBILIARIAS": {
+                "Inversiones en terrenos y bienes naturales": {
+                    "account_number": "220",
+                    "account_type": "Fixed Asset"
+                },
+                "Inversiones en construcciones": {
+                    "account_number": "221",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "22",
+                "account_type": "Fixed Asset"
+            },
+            "INMOVILIZADO EN CURSO Y ANTICIPOS": {
+                "Inmovilizado material en curso": {
+                    "account_number": "230",
+                    "account_type": "Fixed Asset"
+                },
+                "Inmovilizado intangible en curso": {
+                    "account_number": "233",
+                    "account_type": "Fixed Asset"
+                },
+                "Anticipos para inmovilizaciones": {
+                    "account_number": "239",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "23",
+                "account_type": "Fixed Asset"
+            },
+            "INVERSIONES FINANCIERAS A LARGO PLAZO (PARTES VINCULADAS)": {
+                "Participaciones a largo plazo en partes vinculadas": {
+                    "account_number": "240",
+                    "account_type": "Fixed Asset"
+                },
+                "Valores representativos de deuda a largo plazo, partes vinculadas": {
+                    "account_number": "242",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "24",
+                "account_type": "Fixed Asset"
+            },
+            "OTRAS INVERSIONES FINANCIERAS A LARGO PLAZO": {
+                "Inversiones financieras a largo plazo en instrumentos de patrimonio": {
+                    "account_number": "250",
+                    "account_type": "Fixed Asset"
+                },
+                "Valores representativos de deuda a largo plazo": {
+                    "account_number": "251",
+                    "account_type": "Fixed Asset"
+                },
+                "Créditos a largo plazo": {
+                    "account_number": "252",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "25",
+                "account_type": "Fixed Asset"
+            },
+            "FIANZAS Y DEPÓSITOS CONSTITUIDOS A LARGO PLAZO": {
+                "Fianzas constituidas a largo plazo": {
+                    "account_number": "260",
+                    "account_type": "Fixed Asset"
+                },
+                "Depósitos constituidos a largo plazo": {
+                    "account_number": "261",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "26",
+                "account_type": "Fixed Asset"
+            },
+            "AMORTIZACIÓN ACUMULADA": {
+                "Amortización acumulada del inmovilizado intangible": {
+                    "account_number": "280",
+                    "account_type": "Accumulated Depreciation"
+                },
+                "Amortización acumulada del inmovilizado material": {
+                    "account_number": "281",
+                    "account_type": "Accumulated Depreciation"
+                },
+                "Amortización acumulada de inversiones inmobiliarias": {
+                    "account_number": "282",
+                    "account_type": "Accumulated Depreciation"
+                },
+                "account_number": "28",
+                "account_type": "Accumulated Depreciation"
+            },
+            "DETERIORO DE VALOR": {
+                "Deterioro de valor del inmovilizado intangible": {
+                    "account_number": "290",
+                    "account_type": "Fixed Asset"
+                },
+                "Deterioro de valor del inmovilizado material": {
+                    "account_number": "291",
+                    "account_type": "Fixed Asset"
+                },
+                "Deterioro de valor de inversiones inmobiliarias": {
+                    "account_number": "292",
+                    "account_type": "Fixed Asset"
+                },
+                "account_number": "29",
+                "account_type": "Fixed Asset"
+            },
+            "EXISTENCIAS": {
+                "Mercaderías": {
+                    "account_number": "300",
+                    "account_type": "Stock"
+                },
+                "Mercaderías en tránsito": {
+                    "account_number": "301",
+                    "account_type": "Stock Received But Not Billed"
+                },
+                "account_number": "30",
+                "account_type": "Stock"
+            },
+            "MATERIAS PRIMAS": {
+                "Materias primas": {
+                    "account_number": "310",
+                    "account_type": "Stock"
+                },
+                "Materias primas en tránsito": {
+                    "account_number": "311",
+                    "account_type": "Stock Received But Not Billed"
+                },
+                "account_number": "31",
+                "account_type": "Stock"
+            },
+            "OTROS APROVISIONAMIENTOS": {
+                "Otros aprovisionamientos": {
+                    "account_number": "320",
+                    "account_type": "Stock"
+                },
+                "account_number": "32",
+                "account_type": "Stock"
+            },
+            "PRODUCTOS EN CURSO": {
+                "Productos en curso": {
+                    "account_number": "330",
+                    "account_type": "Stock"
+                },
+                "account_number": "33",
+                "account_type": "Stock"
+            },
+            "PRODUCTOS SEMITERMINADOS": {
+                "Productos semiterminados": {
+                    "account_number": "340",
+                    "account_type": "Stock"
+                },
+                "account_number": "34",
+                "account_type": "Stock"
+            },
+            "PRODUCTOS TERMINADOS": {
+                "Productos terminados": {
+                    "account_number": "350",
+                    "account_type": "Stock"
+                },
+                "account_number": "35",
+                "account_type": "Stock"
+            },
+            "SUBPRODUCTOS Y RESIDUOS": {
+                "Subproductos": {
+                    "account_number": "360",
+                    "account_type": "Stock"
+                },
+                "account_number": "36",
+                "account_type": "Stock"
+            },
+            "DETERIORO DE EXISTENCIAS": {
+                "Deterioro de valor de las existencias": {
+                    "account_number": "390",
+                    "account_type": "Stock"
+                },
+                "account_number": "39",
+                "account_type": "Stock"
+            },
+            "CLIENTES": {
+                "Clientes": {
+                    "account_number": "430",
+                    "account_type": "Receivable"
+                },
+                "Clientes, efectos comerciales a cobrar": {
+                    "account_number": "431",
+                    "account_type": "Receivable"
+                },
+                "Clientes de dudoso cobro": {
+                    "account_number": "436",
+                    "account_type": "Receivable"
+                },
+                "Anticipos de clientes": {
+                    "account_number": "438",
+                    "account_type": "Receivable"
+                },
+                "account_number": "43",
+                "account_type": "Receivable"
+            },
+            "DEUDORES VARIOS": {
+                "Deudores": {
+                    "account_number": "440",
+                    "account_type": "Receivable"
+                },
+                "Deudores, efectos comerciales a cobrar": {
+                    "account_number": "441",
+                    "account_type": "Receivable"
+                },
+                "Deudores de dudoso cobro": {
+                    "account_number": "446",
+                    "account_type": "Receivable"
+                },
+                "account_number": "44",
+                "account_type": "Receivable"
+            },
+            "PERSONAL (ACTIVO)": {
+                "Anticipos de remuneraciones": {
+                    "account_number": "460",
+                    "account_type": "Receivable"
+                },
+                "account_number": "46 ACT",
+                "account_type": "Receivable"
+            },
+            "ADMINISTRACIONES PÚBLICAS DEUDORAS": {
+                "Hacienda Pública, deudora por IVA": {
+                    "account_number": "4700",
+                    "account_type": "Tax"
+                },
+                "Hacienda Pública, deudora por subvenciones": {
+                    "account_number": "4709",
+                    "account_type": "Receivable"
+                },
+                "Hacienda Pública, IVA soportado": {
+                    "account_number": "472",
+                    "account_type": "Tax"
+                },
+                "Hacienda Pública, retenciones y pagos a cuenta": {
+                    "account_number": "473",
+                    "account_type": "Tax"
+                },
+                "account_number": "47 ACT",
+                "account_type": "Receivable"
+            },
+            "AJUSTES POR PERIODIFICACIÓN (ACTIVO)": {
+                "Gastos anticipados": {
+                    "account_number": "480",
+                    "account_type": "Temporary"
+                },
+                "account_number": "48 ACT",
+                "account_type": "Temporary"
+            },
+            "INVERSIONES FINANCIERAS A CORTO PLAZO (PARTES VINCULADAS)": {
+                "Participaciones a corto plazo en partes vinculadas": {
+                    "account_number": "530",
+                    "account_type": "Temporary"
+                },
+                "Valores representativos de deuda a corto plazo, partes vinculadas": {
+                    "account_number": "532",
+                    "account_type": "Temporary"
+                },
+                "account_number": "53",
+                "account_type": "Temporary"
+            },
+            "OTRAS INVERSIONES FINANCIERAS A CORTO PLAZO": {
+                "Inversiones financieras a corto plazo en instrumentos de patrimonio": {
+                    "account_number": "540",
+                    "account_type": "Temporary"
+                },
+                "Valores representativos de deuda a corto plazo": {
+                    "account_number": "541",
+                    "account_type": "Temporary"
+                },
+                "Créditos a corto plazo": {
+                    "account_number": "542",
+                    "account_type": "Temporary"
+                },
+                "Imposiciones a corto plazo": {
+                    "account_number": "548",
+                    "account_type": "Temporary"
+                },
+                "account_number": "54",
+                "account_type": "Temporary"
+            },
+            "OTRAS CUENTAS NO BANCARIAS": {
+                "Cuenta corriente con socios y administradores": {
+                    "account_number": "551",
+                    "account_type": "Receivable"
+                },
+                "Cuenta corriente con empresas del grupo": {
+                    "account_number": "552",
+                    "account_type": "Receivable"
+                },
+                "account_number": "55",
+                "account_type": "Receivable"
+            },
+            "TESORERÍA": {
+                "Caja, euros": {
+                    "account_number": "570",
+                    "account_type": "Cash"
+                },
+                "Bancos e instituciones de crédito c/c a la vista": {
+                    "account_number": "572",
+                    "account_type": "Bank"
+                },
+                "Bancos e instituciones de crédito c/c a corto plazo": {
+                    "account_number": "573",
+                    "account_type": "Bank"
+                },
+                "Bancos e instituciones de crédito, cuentas en divisas": {
+                    "account_number": "574",
+                    "account_type": "Bank"
+                },
+                "Caja, moneda extranjera": {
+                    "account_number": "575",
+                    "account_type": "Cash"
+                },
+                "account_number": "57",
+                "account_type": "Cash"
+            },
+            "account_number": "100000",
+            "root_type": "Asset"
+        },
+        "PASIVO - PGC": {
+            "PROVISIONES A LARGO PLAZO": {
+                "Provisión por retribuciones a largo plazo al personal": {
+                    "account_number": "140",
+                    "account_type": "Payable"
+                },
+                "Provisión para impuestos": {
+                    "account_number": "141",
+                    "account_type": "Payable"
+                },
+                "account_number": "14",
+                "account_type": "Payable"
+            },
+            "DEUDAS A LARGO PLAZO CON ENTIDADES DE CRÉDITO": {
+                "Deudas a largo plazo con entidades de crédito": {
+                    "account_number": "160",
+                    "account_type": "Payable"
+                },
+                "account_number": "16",
+                "account_type": "Payable"
+            },
+            "DEUDAS A LARGO PLAZO CON PARTES VINCULADAS": {
+                "Deudas a largo plazo con empresas del grupo": {
+                    "account_number": "170",
+                    "account_type": "Payable"
+                },
+                "account_number": "17",
+                "account_type": "Payable"
+            },
+            "PASIVOS POR IMPUESTOS DIFERIDOS": {
+                "Pasivos por impuestos diferidos": {
+                    "account_number": "180",
+                    "account_type": "Tax"
+                },
+                "account_number": "18",
+                "account_type": "Tax"
+            },
+            "OTRAS DEUDAS A LARGO PLAZO": {
+                "Otras deudas a largo plazo": {
+                    "account_number": "190",
+                    "account_type": "Payable"
+                },
+                "account_number": "19",
+                "account_type": "Payable"
+            },
+            "PROVEEDORES Y ACREEDORES COMERCIALES": {
+                "Proveedores": {
+                    "account_number": "400",
+                    "account_type": "Payable"
+                },
+                "Proveedores, efectos comerciales a pagar": {
+                    "account_number": "401",
+                    "account_type": "Payable"
+                },
+                "Proveedores, empresas del grupo": {
+                    "account_number": "403",
+                    "account_type": "Payable"
+                },
+                "Proveedores, facturas pendientes de recibir": {
+                    "account_number": "405",
+                    "account_type": "Payable"
+                },
+                "Acreedores por prestaciones de servicios": {
+                    "account_number": "410",
+                    "account_type": "Payable"
+                },
+                "account_number": "40",
+                "account_type": "Payable"
+            },
+            "OTRAS DEUDAS CON EL PERSONAL (PASIVO)": {
+                "Remuneraciones pendientes de pago": {
+                    "account_number": "465",
+                    "account_type": "Payable"
+                },
+                "account_number": "46 PAS",
+                "account_type": "Payable"
+            },
+            "ADMINISTRACIONES PÚBLICAS ACREEDORAS": {
+                "Hacienda Pública, acreedora por IVA": {
+                    "account_number": "4750",
+                    "account_type": "Tax"
+                },
+                "Hacienda Pública, acreedora por retenciones": {
+                    "account_number": "4751",
+                    "account_type": "Tax"
+                },
+                "Organismos de la Seguridad Social, acreedores": {
+                    "account_number": "476",
+                    "account_type": "Payable"
+                },
+                "Hacienda Pública, IVA repercutido": {
+                    "account_number": "477",
+                    "account_type": "Tax"
+                },
+                "account_number": "47 PAS",
+                "account_type": "Payable"
+            },
+            "INGRESOS ANTICIPADOS (PASIVO)": {
+                "Ingresos anticipados": {
+                    "account_number": "485",
+                    "account_type": "Temporary"
+                },
+                "account_number": "48 PAS",
+                "account_type": "Temporary"
+            },
+            "DEUDAS A CORTO PLAZO CON ENTIDADES DE CRÉDITO": {
+                "Deudas a corto plazo con entidades de crédito": {
+                    "account_number": "520",
+                    "account_type": "Payable"
+                },
+                "account_number": "52",
+                "account_type": "Payable"
+            },
+            "account_number": "200000",
+            "root_type": "Liability"
+        },
+        "PATRIMONIO NETO - PGC": {
+            "CAPITAL": {
+                "Capital social": {
+                    "account_number": "100",
+                    "account_type": "Equity"
+                },
+                "Fondo social": {
+                    "account_number": "101",
+                    "account_type": "Equity"
+                },
+                "Capital": {
+                    "account_number": "102",
+                    "account_type": "Equity"
+                },
+                "Socios por desembolsos no exigidos": {
+                    "account_number": "103",
+                    "account_type": "Equity"
+                },
+                "account_number": "10",
+                "account_type": "Equity"
+            },
+            "PRIMA DE EMISIÓN": {
+                "Prima de emisión": {
+                    "account_number": "110",
+                    "account_type": "Equity"
+                },
+                "account_number": "11",
+                "account_type": "Equity"
+            },
+            "RESERVA LEGAL": {
+                "Reserva legal": {
+                    "account_number": "112",
+                    "account_type": "Equity"
+                }
+            },
+            "RESERVAS VOLUNTARIAS": {
+                "Reservas voluntarias": {
+                    "account_number": "113",
+                    "account_type": "Equity"
+                }
+            },
+            "RESERVAS ESPECIALES": {
+                "Reservas especiales": {
+                    "account_number": "114",
+                    "account_type": "Equity"
+                }
+            },
+            "REMANENTE": {
+                "Remanente": {
+                    "account_number": "120",
+                    "account_type": "Equity"
+                },
+                "account_number": "12",
+                "account_type": "Equity"
+            },
+            "RESULTADOS NEGATIVOS": {
+                "Resultados negativos de ejercicios anteriores": {
+                    "account_number": "121",
+                    "account_type": "Equity"
+                }
+            },
+            "RESULTADO DEL EJERCICIO": {
+                "Resultado del ejercicio": {
+                    "account_number": "129",
+                    "account_type": "Equity"
+                }
+            },
+            "SUBVENCIONES, DONACIONES Y LEGADOS": {
+                "Subvenciones oficiales de capital": {
+                    "account_number": "130",
+                    "account_type": "Equity"
+                },
+                "Donaciones y legados": {
+                    "account_number": "131",
+                    "account_type": "Equity"
+                },
+                "account_number": "13",
+                "account_type": "Equity"
+            },
+            "account_number": "300000",
+            "root_type": "Equity"
+        },
+        "GASTOS - PGC": {
+            "COMPRAS": {
+                "Compras de mercaderías": {
+                    "account_number": "600",
+                    "account_type": "Cost of Goods Sold"
+                },
+                "Compras de materias primas": {
+                    "account_number": "601",
+                    "account_type": "Cost of Goods Sold"
+                },
+                "Compras de otros aprovisionamientos": {
+                    "account_number": "602",
+                    "account_type": "Cost of Goods Sold"
+                },
+                "Trabajos realizados por otras empresas": {
+                    "account_number": "607",
+                    "account_type": "Expense Account"
+                },
+                "Devoluciones de compras": {
+                    "account_number": "608",
+                    "account_type": "Expense Account"
+                },
+                "Rappels por compras": {
+                    "account_number": "609",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "60",
+                "account_type": "Cost of Goods Sold"
+            },
+            "VARIACIÓN DE EXISTENCIAS": {
+                "Variation de existences de mercaderías": {
+                    "account_number": "610",
+                    "account_type": "Cost of Goods Sold"
+                },
+                "Variation de existences de materias primas": {
+                    "account_number": "611",
+                    "account_type": "Cost of Goods Sold"
+                },
+                "account_number": "61",
+                "account_type": "Cost of Goods Sold"
+            },
+            "SERVICIOS EXTERIORES": {
+                "Arrendamientos y cánones": {
+                    "account_number": "620",
+                    "account_type": "Expense Account"
+                },
+                "Reparaciones y conservación": {
+                    "account_number": "621",
+                    "account_type": "Expense Account"
+                },
+                "Servicios profesionales independientes": {
+                    "account_number": "622",
+                    "account_type": "Expense Account"
+                },
+                "Transportes": {
+                    "account_number": "623",
+                    "account_type": "Expense Account"
+                },
+                "Primas de seguros": {
+                    "account_number": "624",
+                    "account_type": "Expense Account"
+                },
+                "Servicios bancarios y similares": {
+                    "account_number": "625",
+                    "account_type": "Expense Account"
+                },
+                "Publicidad, propaganda y RRPP": {
+                    "account_number": "626",
+                    "account_type": "Expense Account"
+                },
+                "Suministros": {
+                    "account_number": "628",
+                    "account_type": "Expense Account"
+                },
+                "Otros servicios": {
+                    "account_number": "629",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "62",
+                "account_type": "Expense Account"
+            },
+            "TRIBUTOS": {
+                "Impuesto sobre beneficios": {
+                    "account_number": "630",
+                    "account_type": "Tax"
+                },
+                "Otros tributos": {
+                    "account_number": "631",
+                    "account_type": "Tax"
+                },
+                "account_number": "63",
+                "account_type": "Tax"
+            },
+            "GASTOS DE PERSONAL": {
+                "Sueldos y salarios": {
+                    "account_number": "640",
+                    "account_type": "Expense Account"
+                },
+                "Indemnizaciones": {
+                    "account_number": "641",
+                    "account_type": "Expense Account"
+                },
+                "Seguridad Social a cargo de la empresa": {
+                    "account_number": "642",
+                    "account_type": "Expense Account"
+                },
+                "Otros gastos sociales": {
+                    "account_number": "649",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "64",
+                "account_type": "Expense Account"
+            },
+            "OTROS GASTOS DE GESTIÓN": {
+                "Pérdidas de créditos comerciales incobrables": {
+                    "account_number": "650",
+                    "account_type": "Expense Account"
+                },
+                "Otros gastos de gestión": {
+                    "account_number": "659",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "65",
+                "account_type": "Expense Account"
+            },
+            "GASTOS FINANCIEROS": {
+                "Intereses de deudas": {
+                    "account_number": "660",
+                    "account_type": "Expense Account"
+                },
+                "Otros gastos financieros": {
+                    "account_number": "669",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "66",
+                "account_type": "Expense Account"
+            },
+            "AMORTIZACIONES": {
+                "Amortización del inmovilizado intangible": {
+                    "account_number": "680",
+                    "account_type": "Depreciation"
+                },
+                "Amortización del inmovilizado material": {
+                    "account_number": "681",
+                    "account_type": "Depreciation"
+                },
+                "Amortización de inversiones inmobiliarias": {
+                    "account_number": "682",
+                    "account_type": "Depreciation"
+                },
+                "account_number": "68",
+                "account_type": "Depreciation"
+            },
+            "PÉRDIDAS POR DETERIORO Y PROVISIONES": {
+                "Pérdidas por deterioro de existencias": {
+                    "account_number": "694",
+                    "account_type": "Expense Account"
+                },
+                "account_number": "69",
+                "account_type": "Expense Account"
+            },
+            "account_number": "400000",
+            "root_type": "Expense"
+        },
+        "INGRESOS - PGC": {
+            "VENTAS": {
+                "Ventas de mercaderías": {
+                    "account_number": "700",
+                    "account_type": "Income Account"
+                },
+                "Ventas de productos terminados": {
+                    "account_number": "701",
+                    "account_type": "Income Account"
+                },
+                "Prestación de servicios": {
+                    "account_number": "705",
+                    "account_type": "Income Account"
+                },
+                "Devoluciones de ventas": {
+                    "account_number": "708",
+                    "account_type": "Income Account"
+                },
+                "Rappels sobre ventas": {
+                    "account_number": "709",
+                    "account_type": "Income Account"
+                },
+                "account_number": "70",
+                "account_type": "Income Account"
+            },
+            "TRABAJOS REALIZADOS POR LA EMPRESA PARA SU ACTIVO": {
+                "Trabajos realizados para el inmovilizado intangible": {
+                    "account_number": "730",
+                    "account_type": "Income Account"
+                },
+                "Trabajos realizados para el inmovilizado material": {
+                    "account_number": "731",
+                    "account_type": "Income Account"
+                },
+                "account_number": "73",
+                "account_type": "Income Account"
+            },
+            "SUBVENCIONES, DONACIONES Y LEGADOS": {
+                "Subvenciones, donaciones y legados a la explotación": {
+                    "account_number": "740",
+                    "account_type": "Income Account"
+                },
+                "account_number": "74",
+                "account_type": "Income Account"
+            },
+            "OTROS INGRESOS DE GESTIÓN": {
+                "Ingresos por arrendamientos": {
+                    "account_number": "752",
+                    "account_type": "Income Account"
+                },
+                "Otros ingresos de gestión": {
+                    "account_number": "759",
+                    "account_type": "Income Account"
+                },
+                "account_number": "75",
+                "account_type": "Income Account"
+            },
+            "INGRESOS FINANCIEROS": {
+                "Ingresos de participaciones en instrumentos de patrimonio": {
+                    "account_number": "760",
+                    "account_type": "Income Account"
+                },
+                "Ingresos de créditos": {
+                    "account_number": "762",
+                    "account_type": "Income Account"
+                },
+                "Otros ingresos financieros": {
+                    "account_number": "769",
+                    "account_type": "Income Account"
+                },
+                "account_number": "76",
+                "account_type": "Income Account"
+            },
+            "BENEFICIOS POR ENAJENACIÓN DE INMOVILIZADO": {
+                "Beneficios por enajenación del inmovilizado": {
+                    "account_number": "771",
+                    "account_type": "Income Account"
+                },
+                "account_number": "77",
+                "account_type": "Income Account"
+            },
+            "EXCESOS Y APLICACIONES DE PROVISIONES": {
+                "Excesos de provisiones": {
+                    "account_number": "790",
+                    "account_type": "Income Account"
+                },
+                "account_number": "79",
+                "account_type": "Income Account"
+            },
+            "account_number": "500000",
+            "root_type": "Income"
+        }
+    }
+}
