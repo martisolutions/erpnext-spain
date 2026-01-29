@@ -26,7 +26,7 @@ app_license = "mpl-2.0"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/martisolutions/css/martisolutions.css"
-# app_include_js = "/assets/martisolutions/js/martisolutions.js"
+app_include_js = "/assets/martisolutions/js/ai_chat_widget.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/martisolutions/css/martisolutions.css"
