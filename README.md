@@ -1,91 +1,57 @@
-# erpnext-spain — Frappe/ERPNext App
+# ERPNext Spain: implanta ERPNext en España más rápido, con menos riesgo y mejor adopción
 
-App de adaptacion de ERPNext al mercado espanol.
+erpnext-spain adapta ERPNext al contexto español para acelerar implantaciones productivas, reducir retrabajos y mejorar la experiencia de usuario desde el primer día.
 
-Este proyecto:
-- Traduce correctamente muchas palabras y textos que aparecen sin traducir en instalaciones estandar.
-- Implementa el Chart of Accounts espanol (Plan General Contable) para facilitar la puesta en marcha contable en Espana.
+Incluye:
+- Traducciones al español para mejorar la experiencia de uso.
+- Plan General Contable (PGC) para arrancar la contabilidad con una base sólida.
+- Plantillas de impuestos en España (IVA e IGIC) listas para configurar por empresa.
+
+## Valor para tu proyecto
+
+- Menos tiempo de arranque: estructura contable y fiscal preparada para España.
+- Menos errores en puesta en marcha: base coherente para un entorno nuevo.
+- Mejor adopción de usuarios: terminología y textos en español.
 
 ## Requisitos
 
-- Frappe >= v15
-- ERPNext >= v15
-- Python >= 3.10
+- ERPNext v16 (única versión soportada)
+- Frappe v16
+- Python 3.10 o superior
 
-## Instalacion
+## Requisito principal: instalación limpia
+
+Esta app está diseñada para instalarse sobre un entorno limpio de ERPNext v16.
+
+Instalación limpia significa:
+- Sin migraciones arrastradas desde otras localizaciones.
+- Sin personalizaciones heredadas que alteren cuentas o plantillas fiscales base.
+- Con ERPNext instalado primero y erpnext-spain después.
+
+## Instalación (orden recomendado)
 
 ```bash
-# Desde el directorio frappe-bench
+# Desde frappe-bench
+
+# 1) Instalar ERPNext
+bench get-app erpnext --branch version-16
+bench --site <tu-sitio> install-app erpnext
+
+# 2) Instalar erpnext-spain
 bench get-app erpnext-spain <repo-url>
-bench --site <site> install-app erpnext_spain
-bench migrate
+bench --site <tu-sitio> install-app erpnext_spain
+
+# 3) Aplicar cambios
+bench --site <tu-sitio> migrate
 bench build
 ```
 
-Durante la instalacion se ejecutan automaticamente:
-- Compilacion de traducciones al espanol.
-- Copia del Plan General Contable al directorio de ERPNext.
+## Soporte
 
-## Estructura de la app
+Para implantaciones, dudas técnicas o soporte de localización, contacta con:
 
-```text
-erpnext_spain/
-|- hooks.py
-|- modules.txt
-|- patches.txt
-|- locale/
-|- translations/
-|- setup/
-|  |- setup.py
-|- erpnext_spain/
-|  |- utils.py
-|  |- charts/
-|     |- es_plan_general_contable.json
-```
+soporte@martisolutions.tech
 
-## Hooks y ciclo de vida
+## Licencia
 
-Definidos en hooks.py:
-- after_install: compila traducciones, copia el plan contable y limpia cache.
-- before_migrate: recompila traducciones.
-- after_migrate: limpia cache.
-
-## Plantillas de impuestos ES (IVA e IGIC)
-
-Se incluye un fixture plantilla para impuestos de Espana:
-
-- [erpnext_spain/fixtures/tax_templates_es.example.json](erpnext_spain/fixtures/tax_templates_es.example.json)
-
-Cobertura incluida:
-
-- Ventas y Compras
-- IVA 21%, 10%, 4%
-- IGIC 8%
-- Con y sin impuestos incluidos en el precio (Imp. Incl.)
-
-Tambien se incluye una utilidad para crear o actualizar automaticamente todas las plantillas por empresa:
-
-- [erpnext_spain/erpnext_spain/tax_setup.py](erpnext_spain/erpnext_spain/tax_setup.py)
-
-Ejemplo de uso:
-
-bench --site TU_SITE execute erpnext_spain.erpnext_spain.tax_setup.install_spanish_tax_templates --kwargs "{'company':'TU_EMPRESA','iva_sales_account':'477000 - H.P. IVA repercutido - TU','iva_purchase_account':'472000 - H.P. IVA soportado - TU','igic_sales_account':'477100 - H.P. IGIC repercutido - TU','igic_purchase_account':'472100 - H.P. IGIC soportado - TU'}"
-
-## Contribucion
-
-```bash
-cd apps/erpnext-spain
-pre-commit install
-```
-
-Pre-commit usa:
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-## License
-
-mpl-2.0
-
-Initial commit by Marti Solutions
+MPL-2.0
