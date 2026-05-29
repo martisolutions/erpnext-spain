@@ -1,9 +1,9 @@
 [project]
-name = "martisolutions"
+name = "erpnext-spain"
 authors = [
-    { name = "Martisolutions", email = "desarrollo@martisolutions.com"}
+    { name = "ERPNext Spain" }
 ]
-description = "Martisolutions App"
+description = "Adaptacion de ERPNext al mercado espanol"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

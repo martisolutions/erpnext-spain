@@ -1,20 +1,20 @@
-# Spanish translations for martisolutions.
-# Copyright (C) 2026 Martisolutions
-# This file is distributed under the same license as the martisolutions project.
+# Spanish translations for erpnext_spain.
+# Copyright (C) 2026 ERPNext Spain
+# This file is distributed under the same license as the erpnext_spain project.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: martisolutions\n"
-"Report-Msgid-Bugs-To: desarrollo@martisolutions.com\n"
+"Project-Id-Version: erpnext_spain\n"
+"Report-Msgid-Bugs-To: support@erpnext-spain\n"
 "POT-Creation-Date: 2026-04-16 00:00+0000\n"
 "PO-Revision-Date: 2026-04-16 00:00+0000\n"
-"Last-Translator: Martisolutions <desarrollo@martisolutions.com>\n"
-"Language-Team: Spanish <desarrollo@martisolutions.com>\n"
+"Last-Translator: ERPNext Spain <support@erpnext-spain>\n"
+"Language-Team: Spanish <support@erpnext-spain>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: martisolutions custom translation\n"
+"Generated-By: erpnext_spain custom translation\n"
 
 msgid " Phantom Item"
 msgstr " Artículo Fantasma"

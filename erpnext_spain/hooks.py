@@ -1,8 +1,8 @@
-app_name = "martisolutions"
-app_title = "Martisolutions"
-app_publisher = "Martisolutions"
-app_description = "Martisolutions App"
-app_email = "desarrollo@martisolutions.com"
+app_name = "erpnext_spain"
+app_title = "ERPNext Spain"
+app_publisher = "ERPNext Spain"
+app_description = "Adaptacion de ERPNext al mercado espanol"
+app_email = "soporte@martisolutions.tech"
 app_license = "mpl-2.0"
 
 # Apps
@@ -13,11 +13,11 @@ app_license = "mpl-2.0"
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
-# 		"name": "martisolutions",
-# 		"logo": "/assets/martisolutions/logo.png",
-# 		"title": "Martisolutions",
-# 		"route": "/martisolutions",
-# 		"has_permission": "martisolutions.api.permission.has_app_permission"
+# 		"name": "erpnext_spain",
+# 		"logo": "/assets/erpnext_spain/logo.png",
+# 		"title": "ERPNext Spain",
+# 		"route": "/erpnext_spain",
+# 		"has_permission": "erpnext_spain.api.permission.has_app_permission"
 # 	}
 # ]
 
@@ -25,15 +25,14 @@ app_license = "mpl-2.0"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/martisolutions/css/martisolutions.css"
-app_include_js = "/assets/martisolutions/js/ai_chat_widget.js"
+# app_include_css = "/assets/erpnext_spain/css/erpnext_spain.css"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/martisolutions/css/martisolutions.css"
-# web_include_js = "/assets/martisolutions/js/martisolutions.js"
+# web_include_css = "/assets/erpnext_spain/css/erpnext_spain.css"
+# web_include_js = "/assets/erpnext_spain/js/erpnext_spain.js"
 
 # include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "martisolutions/public/scss/website"
+# website_theme_scss = "erpnext_spain/public/scss/website"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
@@ -51,7 +50,7 @@ app_include_js = "/assets/martisolutions/js/ai_chat_widget.js"
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "martisolutions/public/icons.svg"
+# app_include_icons = "erpnext_spain/public/icons.svg"
 
 # Home Pages
 # ----------
@@ -75,45 +74,45 @@ app_include_js = "/assets/martisolutions/js/ai_chat_widget.js"
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "martisolutions.utils.jinja_methods",
-# 	"filters": "martisolutions.utils.jinja_filters"
+# 	"methods": "erpnext_spain.utils.jinja_methods",
+# 	"filters": "erpnext_spain.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "martisolutions.install.before_install"
-after_install = "martisolutions.martisolutions.utils.after_install"
-before_migrate = "martisolutions.martisolutions.utils.before_migrate"
-after_migrate = "martisolutions.martisolutions.utils.after_migrate"
+# before_install = "erpnext_spain.install.before_install"
+after_install = "erpnext_spain.erpnext_spain.utils.after_install"
+before_migrate = "erpnext_spain.erpnext_spain.utils.before_migrate"
+after_migrate = "erpnext_spain.erpnext_spain.utils.after_migrate"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "martisolutions.uninstall.before_uninstall"
-# after_uninstall = "martisolutions.uninstall.after_uninstall"
+# before_uninstall = "erpnext_spain.uninstall.before_uninstall"
+# after_uninstall = "erpnext_spain.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "martisolutions.utils.before_app_install"
-# after_app_install = "martisolutions.utils.after_app_install"
+# before_app_install = "erpnext_spain.utils.before_app_install"
+# after_app_install = "erpnext_spain.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "martisolutions.utils.before_app_uninstall"
-# after_app_uninstall = "martisolutions.utils.after_app_uninstall"
+# before_app_uninstall = "erpnext_spain.utils.before_app_uninstall"
+# after_app_uninstall = "erpnext_spain.utils.after_app_uninstall"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "martisolutions.notifications.get_notification_config"
+# notification_config = "erpnext_spain.notifications.get_notification_config"
 
 # Permissions
 # -----------
@@ -152,39 +151,39 @@ after_migrate = "martisolutions.martisolutions.utils.after_migrate"
 
 # scheduler_events = {
 # 	"all": [
-# 		"martisolutions.tasks.all"
+# 		"erpnext_spain.tasks.all"
 # 	],
 # 	"daily": [
-# 		"martisolutions.tasks.daily"
+# 		"erpnext_spain.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"martisolutions.tasks.hourly"
+# 		"erpnext_spain.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"martisolutions.tasks.weekly"
+# 		"erpnext_spain.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"martisolutions.tasks.monthly"
+# 		"erpnext_spain.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "martisolutions.install.before_tests"
+# before_tests = "erpnext_spain.install.before_tests"
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "martisolutions.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "erpnext_spain.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "martisolutions.task.get_dashboard_data"
+# 	"Task": "erpnext_spain.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -198,13 +197,13 @@ after_migrate = "martisolutions.martisolutions.utils.after_migrate"
 
 # Request Events
 # ----------------
-# before_request = ["martisolutions.utils.before_request"]
-# after_request = ["martisolutions.utils.after_request"]
+# before_request = ["erpnext_spain.utils.before_request"]
+# after_request = ["erpnext_spain.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["martisolutions.utils.before_job"]
-# after_job = ["martisolutions.utils.after_job"]
+# before_job = ["erpnext_spain.utils.before_job"]
+# after_job = ["erpnext_spain.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -234,7 +233,7 @@ after_migrate = "martisolutions.martisolutions.utils.after_migrate"
 # --------------------------------
 
 # auth_hooks = [
-# 	"martisolutions.auth.validate"
+# 	"erpnext_spain.auth.validate"
 # ]
 
 # Automatically update python controller files with type annotations for this app.

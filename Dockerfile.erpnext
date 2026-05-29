@@ -3,5 +3,5 @@ FROM frappe/erpnext:v16.5.0
 USER frappe
 WORKDIR /home/frappe/frappe-bench
 
-COPY --chown=frappe:frappe . /tmp/martisolutions
-RUN bench get-app --overwrite /tmp/martisolutions && rm -rf /tmp/martisolutions
+COPY --chown=frappe:frappe . /tmp/erpnext-spain
+RUN bench get-app --overwrite /tmp/erpnext-spain && rm -rf /tmp/erpnext-spain
