@@ -1,5 +1,5 @@
 [project]
-name = "erpnext-spain"
+name = "erpnext_spain"
 authors = [
     { name = "ERPNext Spain" }
 ]
