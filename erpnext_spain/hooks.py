@@ -5,6 +5,35 @@ app_description = "Adaptacion de ERPNext al mercado espanol"
 app_email = "soporte@martisolutions.tech"
 app_license = "mpl-2.0"
 
+fixtures = [
+	{
+		"doctype": "Sales Taxes and Charges Template",
+		"filters": [["title", "in", [
+			"IVA 21%",
+			"IVA 21% Imp. Incl.",
+			"IVA 10%",
+			"IVA 10% Imp. Incl.",
+			"IVA 4%",
+			"IVA 4% Imp. Incl.",
+			"IVA 0%",
+			"IVA 0% Imp. Incl.",
+		]]],
+	},
+	{
+		"doctype": "Purchase Taxes and Charges Template",
+		"filters": [["title", "in", [
+			"IVA 21%",
+			"IVA 21% Imp. Incl.",
+			"IVA 10%",
+			"IVA 10% Imp. Incl.",
+			"IVA 4%",
+			"IVA 4% Imp. Incl.",
+			"IVA 0%",
+			"IVA 0% Imp. Incl.",
+		]]],
+	},
+]
+
 # Apps
 # ------------------
 

@@ -3,8 +3,11 @@ import frappe
 
 
 def after_install():
+    from erpnext_spain.erpnext_spain.tax_setup import normalize_spanish_tax_templates_for_all_companies
+
     compile_app_translations()
     setup_chart_of_accounts()
+    normalize_spanish_tax_templates_for_all_companies()
     frappe.clear_cache()
 
 
@@ -49,5 +52,8 @@ def before_migrate():
 
 
 def after_migrate():
+    from erpnext_spain.erpnext_spain.tax_setup import normalize_spanish_tax_templates_for_all_companies
+
+    normalize_spanish_tax_templates_for_all_companies()
     frappe.clear_cache()
     print("Translation cache cleared.")
