@@ -3,12 +3,23 @@ import frappe
 
 
 def after_install():
-    from erpnext_spain.erpnext_spain.tax_setup import normalize_spanish_tax_templates_for_all_companies
-
     compile_app_translations()
     setup_chart_of_accounts()
-    normalize_spanish_tax_templates_for_all_companies()
+    set_system_settings_defaults()
     frappe.clear_cache()
+
+def set_system_settings_defaults():
+    try:
+        system_settings = frappe.get_single("System Settings")
+        system_settings.country = "Spain"
+        system_settings.time_zone = "Europe/Madrid"
+        system_settings.currency = "EUR"
+        system_settings.language = ""
+        system_settings.save(ignore_permissions=True)
+        frappe.db.commit()
+        print("System Settings initialized for Spain.")
+    except Exception as e:
+        print(f"Could not set System Settings defaults: {e}")
 
 
 def compile_app_translations():
@@ -52,8 +63,5 @@ def before_migrate():
 
 
 def after_migrate():
-    from erpnext_spain.erpnext_spain.tax_setup import normalize_spanish_tax_templates_for_all_companies
-
-    normalize_spanish_tax_templates_for_all_companies()
     frappe.clear_cache()
     print("Translation cache cleared.")

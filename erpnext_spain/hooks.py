@@ -5,34 +5,7 @@ app_description = "Adaptacion de ERPNext al mercado espanol"
 app_email = "soporte@martisolutions.tech"
 app_license = "mpl-2.0"
 
-fixtures = [
-	{
-		"doctype": "Sales Taxes and Charges Template",
-		"filters": [["title", "in", [
-			"IVA 21%",
-			"IVA 21% Imp. Incl.",
-			"IVA 10%",
-			"IVA 10% Imp. Incl.",
-			"IVA 4%",
-			"IVA 4% Imp. Incl.",
-			"IVA 0%",
-			"IVA 0% Imp. Incl.",
-		]]],
-	},
-	{
-		"doctype": "Purchase Taxes and Charges Template",
-		"filters": [["title", "in", [
-			"IVA 21%",
-			"IVA 21% Imp. Incl.",
-			"IVA 10%",
-			"IVA 10% Imp. Incl.",
-			"IVA 4%",
-			"IVA 4% Imp. Incl.",
-			"IVA 0%",
-			"IVA 0% Imp. Incl.",
-		]]],
-	},
-]
+fixtures = ["Custom Field"]
 
 # Apps
 # ------------------
@@ -55,6 +28,10 @@ fixtures = [
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/erpnext_spain/css/erpnext_spain.css"
+app_include_js = "/assets/erpnext_spain/js/erpnext_spain.js"
+
+setup_wizard_requires = "assets/erpnext_spain/js/setup_wizard.js"
+setup_wizard_stages = "erpnext_spain.erpnext_spain.utils.setup.get_setup_stages"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/erpnext_spain/css/erpnext_spain.css"
@@ -70,8 +47,10 @@ fixtures = [
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
 
-# include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {
+	"Sales Invoice": "public/js/sales_invoice_verifactu.js",
+	"POS Invoice": "public/js/pos_invoice_verifactu.js"
+}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -167,34 +146,30 @@ after_migrate = "erpnext_spain.erpnext_spain.utils.after_migrate"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Sales Invoice": {
+		"on_submit": "erpnext_spain.erpnext_spain.integrations.verifactu.api.invoice_sign.auto_sign_on_submit",
+		"before_insert": "erpnext_spain.erpnext_spain.integrations.verifactu.api.invoice_sign.clear_verifactu_fields_on_amend"
+	},
+	"POS Invoice": {
+		"on_submit": "erpnext_spain.erpnext_spain.integrations.verifactu.api.invoice_sign.auto_sign_on_submit",
+		"before_insert": "erpnext_spain.erpnext_spain.integrations.verifactu.api.invoice_sign.clear_verifactu_fields_on_amend"
+	}
+}
 
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"erpnext_spain.tasks.all"
-# 	],
-# 	"daily": [
-# 		"erpnext_spain.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"erpnext_spain.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"erpnext_spain.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"erpnext_spain.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"hourly": [
+		"erpnext_spain.erpnext_spain.doctype.verifactu_settings.verifactu_settings.scheduled_health_check"
+	],
+	"cron": {
+		"*/5 * * * *": [
+			"erpnext_spain.erpnext_spain.integrations.verifactu.scheduled.check_pending_invoices.check_pending_invoices"
+		]
+	}
+}
 
 # Testing
 # -------

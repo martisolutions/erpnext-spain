@@ -1,0 +1,1 @@
+from erpnext_spain.erpnext_spain.utils.taxes.setup import sync_taxes_and_accounts

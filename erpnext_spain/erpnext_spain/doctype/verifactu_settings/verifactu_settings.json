@@ -1,0 +1,63 @@
+{
+ "doctype": "DocType",
+ "name": "Verifactu Settings",
+ "module": "ERPNext Spain",
+ "issingle": 1,
+ "editable_grid": 1,
+ "track_changes": 1,
+ "field_order": [
+  "connection_status",
+  "last_check_time",
+  "section_break_config",
+  "api_key",
+  "enable_test_env",
+  "check_connection"
+ ],
+ "fields": [
+  {
+   "fieldname": "connection_status",
+   "fieldtype": "Select",
+   "label": "Estado de la Conexion",
+   "options": "Desconocido\nConectado\nDesconectado",
+   "default": "Desconocido",
+   "read_only": 1,
+   "in_list_view": 1,
+   "indicator": {
+    "Desconocido": "gray",
+    "Conectado": "green",
+    "Desconectado": "red"
+   }
+  },
+  {
+   "fieldname": "last_check_time",
+   "fieldtype": "Datetime",
+   "label": "Ultima conexion verificada",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_config",
+   "fieldtype": "Section Break",
+   "label": "Configuracion"
+  },
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "API Key",
+   "reqd": 1
+  },
+  {
+   "fieldname": "enable_test_env",
+   "fieldtype": "Check",
+   "label": "Habilitar entorno de pruebas"
+  },
+  {
+   "fieldname": "check_connection",
+   "fieldtype": "Button",
+   "label": "Comprobar clave API"
+  }
+ ],
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1},
+  {"role": "Administrator", "read": 1, "write": 1}
+ ]
+}

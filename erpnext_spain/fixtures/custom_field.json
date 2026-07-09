@@ -1,0 +1,394 @@
+[
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_customer_nif",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_customer_nif",
+    "fieldtype": "Data",
+    "label": "NIF/CIF del Cliente",
+    "insert_after": "customer",
+    "mandatory_depends_on": "eval:doc.verifactu_tipo_factura && !doc.verifactu_tipo_factura.startsWith('F2') && !doc.verifactu_tipo_factura.startsWith('R5')",
+    "description": "NIF/CIF del cliente. Se guardará en el maestro de cliente al validar la factura. No requerido para F2 y R5."
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_details_section",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_details_section",
+    "fieldtype": "Section Break",
+    "label": "Verifactu",
+    "insert_after": "ignore_pricing_rule",
+    "collapsible": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_tipo_factura",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_tipo_factura",
+    "fieldtype": "Select",
+    "label": "Tipo de Factura (Verifactu)",
+    "options": "F1 Factura con Identificación\nF2 Factura simplificada sin identificación\nR1 Rectificativa (Art 80.1/80.2/error)\nR2 Rectificativa (Art. 80.3)\nR3 Rectificativa (Art. 80.4)\nR4 Rectificativa (Resto)\nR5 Rectificativa simplificada (Art. 80.3)\nF3 Sustitución de simplificada",
+    "default": "F1 Factura con Identificación",
+    "insert_after": "verifactu_details_section",
+    "reqd": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_tipo_factura_descripcion",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_tipo_factura_descripcion",
+    "fieldtype": "HTML",
+    "label": "",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_factura"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_serie",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_serie",
+    "fieldtype": "Data",
+    "label": "Serie (Verifactu)",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_factura_descripcion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_fecha_expedicion",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_fecha_expedicion",
+    "fieldtype": "Date",
+    "label": "Fecha de Expedición (hoy)",
+    "read_only": 1,
+    "insert_after": "verifactu_serie"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_descripcion",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_descripcion",
+    "fieldtype": "Small Text",
+    "label": "Descripción de la Operación",
+    "insert_after": "verifactu_fecha_expedicion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_uuid",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_uuid",
+    "fieldtype": "Data",
+    "label": "Verifactu UUID",
+    "read_only": 1,
+    "insert_after": "verifactu_descripcion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_column_break",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_column_break",
+    "fieldtype": "Column Break",
+    "label": "",
+    "insert_after": "verifactu_uuid"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_tipo_rectificativa",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_tipo_rectificativa",
+    "fieldtype": "Select",
+    "label": "Tipo de Rectificativa",
+    "options": "S Sustitución\nI Diferencia",
+    "default": "S Sustitución",
+    "insert_after": "verifactu_column_break",
+    "depends_on": "eval:doc.verifactu_tipo_factura && (doc.verifactu_tipo_factura.startsWith('R1') || doc.verifactu_tipo_factura.startsWith('R2') || doc.verifactu_tipo_factura.startsWith('R3') || doc.verifactu_tipo_factura.startsWith('R4') || doc.verifactu_tipo_factura.startsWith('R5'))"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_tipo_rectificativa_info",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_tipo_rectificativa_info",
+    "fieldtype": "HTML",
+    "label": "Explicación tipo de rectificativa",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_rectificativa",
+    "depends_on": "eval:doc.verifactu_tipo_factura && (doc.verifactu_tipo_factura.startsWith('R1') || doc.verifactu_tipo_factura.startsWith('R2') || doc.verifactu_tipo_factura.startsWith('R3') || doc.verifactu_tipo_factura.startsWith('R4') || doc.verifactu_tipo_factura.startsWith('R5'))",
+    "default": "<div style='background:#e8f4fd;padding:8px;border-left:3px solid #2490ef;margin:5px 0;'><b>Sustitución (S):</b> Se emite una nueva factura que sustituye completamente a la anterior. Ejemplo: Se detecta un error en la base imponible y se cancela la factura original, generando una nueva con los datos correctos.<br><br><b>Diferencia (I):</b> Se emite una factura que rectifica solo el importe o algún dato concreto, manteniendo la factura original. Ejemplo: Se aplica un descuento adicional o se corrige el IVA sin cancelar la factura original.</div>"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_numero",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_numero",
+    "fieldtype": "Data",
+    "label": "Número (Verifactu)",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_rectificativa_info"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_fecha_operacion",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_fecha_operacion",
+    "fieldtype": "Date",
+    "label": "Fecha de la Operación",
+    "read_only": 1,
+    "fetch_from": "posting_date",
+    "fetch_if_empty": 1,
+    "insert_after": "verifactu_numero"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_estado",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_estado",
+    "fieldtype": "Data",
+    "label": "Estado Verifactu",
+    "read_only": 1,
+    "insert_after": "verifactu_fecha_operacion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_huella",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_huella",
+    "fieldtype": "Data",
+    "label": "Huella",
+    "read_only": 1,
+    "insert_after": "verifactu_estado"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_url",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_url",
+    "fieldtype": "Data",
+    "label": "URL Verificación",
+    "read_only": 1,
+    "insert_after": "verifactu_huella"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_qr_section",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_qr_section",
+    "fieldtype": "Section Break",
+    "label": "",
+    "insert_after": "verifactu_url"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_qr",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_qr",
+    "fieldtype": "Long Text",
+    "label": "QR (Base64)",
+    "read_only": 1,
+    "hidden": 1,
+    "insert_after": "verifactu_qr_section"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Sales Invoice-verifactu_qr_image",
+    "dt": "Sales Invoice",
+    "fieldname": "verifactu_qr_image",
+    "fieldtype": "HTML",
+    "label": "Código QR",
+    "read_only": 1,
+    "insert_after": "verifactu_qr"
+  }
+ ,
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_customer_nif",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_customer_nif",
+    "fieldtype": "Data",
+    "label": "NIF/CIF del Cliente",
+    "insert_after": "customer",
+    "mandatory_depends_on": "eval:doc.verifactu_tipo_factura && !doc.verifactu_tipo_factura.startsWith('F2') && !doc.verifactu_tipo_factura.startsWith('R5')",
+    "description": "NIF/CIF del cliente. Se guardará en el maestro de cliente al validar la factura. No requerido para F2 y R5."
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_details_section",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_details_section",
+    "fieldtype": "Section Break",
+    "label": "Verifactu",
+    "insert_after": "verifactu_customer_nif",
+    "collapsible": 1
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_tipo_factura",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_tipo_factura",
+    "fieldtype": "Select",
+    "label": "Tipo de Factura (Verifactu)",
+    "options": "F1 Factura con Identificación\nF2 Factura simplificada sin identificación\nR1 Rectificativa (Art 80.1/80.2/error)\nR2 Rectificativa (Art. 80.3)\nR3 Rectificativa (Art. 80.4)\nR4 Rectificativa (Resto)\nR5 Rectificativa simplificada (Art. 80.3)\nF3 Sustitución de simplificada",
+    "read_only": 1,
+    "insert_after": "verifactu_details_section"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_tipo_factura_descripcion",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_tipo_factura_descripcion",
+    "fieldtype": "HTML",
+    "label": "",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_factura"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_serie",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_serie",
+    "fieldtype": "Data",
+    "label": "Serie (Verifactu)",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_factura_descripcion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_fecha_expedicion",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_fecha_expedicion",
+    "fieldtype": "Date",
+    "label": "Fecha de Expedición (hoy)",
+    "read_only": 1,
+    "insert_after": "verifactu_serie"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_descripcion",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_descripcion",
+    "fieldtype": "Small Text",
+    "label": "Descripción de la Operación",
+    "insert_after": "verifactu_fecha_expedicion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_uuid",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_uuid",
+    "fieldtype": "Data",
+    "label": "Verifactu UUID",
+    "read_only": 1,
+    "insert_after": "verifactu_descripcion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_column_break",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_column_break",
+    "fieldtype": "Column Break",
+    "label": "",
+    "insert_after": "verifactu_uuid"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_tipo_rectificativa",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_tipo_rectificativa",
+    "fieldtype": "Select",
+    "label": "Tipo de Rectificativa",
+    "options": "S Sustitución\nI Diferencia",
+    "default": "S Sustitución",
+    "hidden": 1,
+    "insert_after": "verifactu_column_break"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_tipo_rectificativa_info",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_tipo_rectificativa_info",
+    "fieldtype": "HTML",
+    "label": "Explicación tipo de rectificativa",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_rectificativa"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_numero",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_numero",
+    "fieldtype": "Data",
+    "label": "Número (Verifactu)",
+    "read_only": 1,
+    "insert_after": "verifactu_tipo_rectificativa_info"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_fecha_operacion",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_fecha_operacion",
+    "fieldtype": "Date",
+    "label": "Fecha de la Operación",
+    "read_only": 1,
+    "fetch_from": "posting_date",
+    "fetch_if_empty": 1,
+    "insert_after": "verifactu_numero"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_estado",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_estado",
+    "fieldtype": "Data",
+    "label": "Estado Verifactu",
+    "read_only": 1,
+    "insert_after": "verifactu_fecha_operacion"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_huella",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_huella",
+    "fieldtype": "Data",
+    "label": "Huella",
+    "read_only": 1,
+    "insert_after": "verifactu_estado"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_url",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_url",
+    "fieldtype": "Data",
+    "label": "URL Verificación",
+    "read_only": 1,
+    "insert_after": "verifactu_huella"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_qr_section",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_qr_section",
+    "fieldtype": "Section Break",
+    "label": "",
+    "insert_after": "verifactu_url"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_qr",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_qr",
+    "fieldtype": "Long Text",
+    "label": "QR (Base64)",
+    "read_only": 1,
+    "hidden": 1,
+    "insert_after": "verifactu_qr_section"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "POS Invoice-verifactu_qr_image",
+    "dt": "POS Invoice",
+    "fieldname": "verifactu_qr_image",
+    "fieldtype": "HTML",
+    "label": "Código QR",
+    "read_only": 1,
+    "insert_after": "verifactu_qr"
+  }
+]
